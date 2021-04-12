@@ -8,8 +8,8 @@ Investigative Questions (itemized list of 4 items) - both team members (2 questi
 
 * When will the United States be fully vaccinated?
 * What is the current rate of vaccinations?
-* 
-* How many full vaccinations (in total) is enough?
+* What is the current rate of full vaccinations?
+* How many full vaccinations (in total) is enough for herd immunity?
 
 Methodology (2-3 paragraphs) - both team members (divide equitably) Describe the approach you will use to develop the project . Your description must include: Brief description of the data set the project will investigate (including source, size, organization, who contributed the data set, date of the most recent update) What kind of transformations and data structures you envision you will be using in carrying out the project work. Do not use vague statements. Credit is earned for being specific, precise, clear, and well-organized.
 
