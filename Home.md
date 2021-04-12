@@ -4,7 +4,7 @@ Anthony/Jordy, April 11 2020 Motivation (one paragraph) - Anthony
 
 In this project, we will use the global vaccination data table to create a real data-driven estimate for how long it will take to fully vaccinate the United States and achieve herd immunity. This project will ONLY be concerned with data pertaining to the United States vaccination rates and times. It will not proceed with data from outside the United States population. This is in order to attempt to create a real timeline and expectations for when life will be "normal".
 
-Investigative Questions (itemized list of 4 items) - both team members (2 question per team member) State clearly and precisely FOUR questions that will guide your project work and give interesting insights into the data set.
+**Investigative Questions (itemized list of 4 items) - both team members (2 question per team member) State clearly and precisely FOUR questions that will guide your project work and give interesting insights into the data set.**
 
 * When will the United States be fully vaccinated?
 * What is the current rate of vaccinations?
