@@ -1,4 +1,3 @@
-Welcome to the comp-525-project wiki!
 Anthony/Jordy, April 11 2020 Motivation (one paragraph) - Anthony 
 **Address clearly and precisely the following question: What specific investigation will the project carry out?** 
 
